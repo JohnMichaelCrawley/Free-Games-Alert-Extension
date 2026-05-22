@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Free Games Alerts",
+  "version": "1.0",
+  "description": "Get notified when new free games are posted",
+
+  "permissions": [
+    "storage",
+    "notifications",
+    "alarms"
+  ],
+
+"host_permissions": [
+  "https://www.reddit.com/*",
+  "https://discord.com/*"
+],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_popup": "index.html"
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
